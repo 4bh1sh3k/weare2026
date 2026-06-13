@@ -1,0 +1,266 @@
+{
+  "A": [
+    {
+      "name": "Mexico",
+      "code": "MEX",
+      "elo": 1854
+    },
+    {
+      "name": "South Korea",
+      "code": "KOR",
+      "elo": 1818
+    },
+    {
+      "name": "Czech Republic",
+      "code": "CZE",
+      "elo": 1754
+    },
+    {
+      "name": "South Africa",
+      "code": "RSA",
+      "elo": 1631
+    }
+  ],
+  "B": [
+    {
+      "name": "Switzerland",
+      "code": "SUI",
+      "elo": 1850
+    },
+    {
+      "name": "Canada",
+      "code": "CAN",
+      "elo": 1812
+    },
+    {
+      "name": "Bosnia & Herzegovina",
+      "code": "BIH",
+      "elo": 1630
+    },
+    {
+      "name": "Qatar",
+      "code": "QAT",
+      "elo": 1593
+    }
+  ],
+  "C": [
+    {
+      "name": "Brazil",
+      "code": "BRA",
+      "elo": 1937
+    },
+    {
+      "name": "Morocco",
+      "code": "MAR",
+      "elo": 1914
+    },
+    {
+      "name": "Scotland",
+      "code": "SCO",
+      "elo": 1738
+    },
+    {
+      "name": "Haiti",
+      "code": "HAI",
+      "elo": 1598
+    }
+  ],
+  "D": [
+    {
+      "name": "Turkey",
+      "code": "TUR",
+      "elo": 1861
+    },
+    {
+      "name": "United States",
+      "code": "USA",
+      "elo": 1811
+    },
+    {
+      "name": "Australia",
+      "code": "AUS",
+      "elo": 1813
+    },
+    {
+      "name": "Paraguay",
+      "code": "PAR",
+      "elo": 1797
+    }
+  ],
+  "E": [
+    {
+      "name": "Ecuador",
+      "code": "ECU",
+      "elo": 1889
+    },
+    {
+      "name": "Germany",
+      "code": "GER",
+      "elo": 1938
+    },
+    {
+      "name": "Ivory Coast",
+      "code": "CIV",
+      "elo": 1745
+    },
+    {
+      "name": "Curacao",
+      "code": "CUW",
+      "elo": 1521
+    }
+  ],
+  "F": [
+    {
+      "name": "Netherlands",
+      "code": "NED",
+      "elo": 1937
+    },
+    {
+      "name": "Japan",
+      "code": "JPN",
+      "elo": 1915
+    },
+    {
+      "name": "Sweden",
+      "code": "SWE",
+      "elo": 1764
+    },
+    {
+      "name": "Tunisia",
+      "code": "TUN",
+      "elo": 1702
+    }
+  ],
+  "G": [
+    {
+      "name": "Belgium",
+      "code": "BEL",
+      "elo": 1862
+    },
+    {
+      "name": "Iran",
+      "code": "IRN",
+      "elo": 1814
+    },
+    {
+      "name": "Egypt",
+      "code": "EGY",
+      "elo": 1747
+    },
+    {
+      "name": "New Zealand",
+      "code": "NZL",
+      "elo": 1649
+    }
+  ],
+  "H": [
+    {
+      "name": "Spain",
+      "code": "ESP",
+      "elo": 2064
+    },
+    {
+      "name": "Uruguay",
+      "code": "URU",
+      "elo": 1857
+    },
+    {
+      "name": "Saudi Arabia",
+      "code": "KSA",
+      "elo": 1658
+    },
+    {
+      "name": "Cape Verde",
+      "code": "CPV",
+      "elo": 1621
+    }
+  ],
+  "I": [
+    {
+      "name": "France",
+      "code": "FRA",
+      "elo": 2018
+    },
+    {
+      "name": "Norway",
+      "code": "NOR",
+      "elo": 1835
+    },
+    {
+      "name": "Senegal",
+      "code": "SEN",
+      "elo": 1845
+    },
+    {
+      "name": "Iraq",
+      "code": "IRQ",
+      "elo": 1704
+    }
+  ],
+  "J": [
+    {
+      "name": "Argentina",
+      "code": "ARG",
+      "elo": 2051
+    },
+    {
+      "name": "Austria",
+      "code": "AUT",
+      "elo": 1837
+    },
+    {
+      "name": "Algeria",
+      "code": "ALG",
+      "elo": 1804
+    },
+    {
+      "name": "Jordan",
+      "code": "JOR",
+      "elo": 1697
+    }
+  ],
+  "K": [
+    {
+      "name": "Colombia",
+      "code": "COL",
+      "elo": 1924
+    },
+    {
+      "name": "Portugal",
+      "code": "POR",
+      "elo": 1947
+    },
+    {
+      "name": "Uzbekistan",
+      "code": "UZB",
+      "elo": 1776
+    },
+    {
+      "name": "Congo DR",
+      "code": "COD",
+      "elo": 1685
+    }
+  ],
+  "L": [
+    {
+      "name": "England",
+      "code": "ENG",
+      "elo": 1941
+    },
+    {
+      "name": "Croatia",
+      "code": "CRO",
+      "elo": 1902
+    },
+    {
+      "name": "Panama",
+      "code": "PAN",
+      "elo": 1735
+    },
+    {
+      "name": "Ghana",
+      "code": "GHA",
+      "elo": 1567
+    }
+  ]
+}
